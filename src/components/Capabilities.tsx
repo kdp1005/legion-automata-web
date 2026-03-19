@@ -1,19 +1,19 @@
 const TECH_STACK = [
   {
-    category: 'Robotics',
-    items: ['ROS2 Humble/Iron', 'Nav2 Navigation', 'slam_toolbox', 'Gazebo Simulation', 'MoveIt2', 'MuJoCo'],
+    category: 'Industrial Hardware',
+    items: ['FANUC / UR / ABB Arms', 'Allen-Bradley PLCs', 'Siemens S7 / TIA Portal', 'Beckhoff TwinCAT', 'Pneumatics & Actuators', 'Safety Systems (PLe/SIL)'],
   },
   {
-    category: 'AI / ML',
-    items: ['OpenAI Whisper', 'GroundingDINO', 'YOLOv8', 'LLM Task Planning', 'Reinforcement Learning', 'OpenVLA'],
+    category: 'AI & Vision',
+    items: ['OpenCV / Halcon', 'Deep Learning (PyTorch)', 'Defect Detection Models', 'OCR & Barcode Reading', 'Edge Inference (Jetson)', '3D Point Cloud Processing'],
   },
   {
     category: 'Software',
-    items: ['Python / C++', 'React / TypeScript', 'FastAPI', 'PostgreSQL', 'Docker / K8s', 'WebSocket / gRPC'],
+    items: ['Python / C++', 'React / TypeScript', 'FastAPI / Flask', 'PostgreSQL / InfluxDB', 'Docker Deployment', 'OPC-UA / Modbus / MQTT'],
   },
   {
-    category: 'Hardware',
-    items: ['Raspberry Pi 5', 'NVIDIA Jetson', 'Hailo AI Accelerator', 'LIDAR / IMU Sensors', 'Depth Cameras', 'Industrial PLCs'],
+    category: 'Robotics',
+    items: ['ROS2 Humble/Iron', 'Nav2 Navigation', 'MoveIt2 Motion Planning', 'Gazebo Simulation', 'SLAM Mapping', 'Fleet Management'],
   },
 ];
 
@@ -21,22 +21,22 @@ const PROCESS_STEPS = [
   {
     step: '01',
     title: 'Discovery',
-    description: 'We audit your current operations, identify automation opportunities, and quantify the ROI of each potential project.',
+    description: 'We walk your floor, study your process, and identify where automation eliminates bottlenecks — with a clear ROI estimate before any engineering begins.',
   },
   {
     step: '02',
-    title: 'Architecture',
-    description: 'System design, technology selection, and simulation — validating the solution in a digital twin before any hardware is ordered.',
+    title: 'Design',
+    description: 'Mechanical concepts, controls architecture, and software specs — reviewed with your team so there are no surprises. Simulation where it makes sense.',
   },
   {
     step: '03',
     title: 'Build & Test',
-    description: 'Iterative development with continuous hardware-in-the-loop testing. You see progress every week, not after six months.',
+    description: 'Fabrication, wiring, programming, and bench testing at our facility. You get weekly updates and video demos as the system comes together.',
   },
   {
     step: '04',
-    title: 'Deploy & Support',
-    description: 'On-site deployment, operator training, and ongoing monitoring. We build dashboards that give you full visibility into system health.',
+    title: 'Install & Support',
+    description: 'On-site installation, commissioning, and operator training. We stay until your team runs it confidently — and provide ongoing support after handoff.',
   },
 ];
 

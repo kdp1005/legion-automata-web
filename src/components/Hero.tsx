@@ -15,15 +15,15 @@ export default function Hero() {
 
         {/* Headline */}
         <h1 className="animate-fade-up animate-delay-100 text-4xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight text-navy-100 max-w-4xl">
-          Industrial Automation,{' '}
+          Manufacturing Automation,{' '}
           <span className="text-accent">Intelligently Integrated.</span>
         </h1>
 
         {/* Subheadline */}
         <p className="animate-fade-up animate-delay-200 mt-6 text-lg md:text-xl text-navy-400 max-w-2xl leading-relaxed">
-          We design, build, and deploy autonomous systems — from robotic fleet management 
-          and AI-powered vision to full-stack control platforms — for manufacturing, 
-          logistics, and defense.
+          We design, build, and deploy automation systems — from robot arm workcells 
+          and PLC programming to AI-powered inspection and custom benchtop equipment — 
+          for manufacturers who need to move faster with fewer hands.
         </p>
 
         {/* CTAs */}
@@ -48,9 +48,9 @@ export default function Hero() {
         {/* Metrics bar */}
         <div className="animate-fade-up animate-delay-400 mt-16 grid grid-cols-2 sm:grid-cols-4 gap-8 border-t border-navy-800/60 pt-8">
           {[
-            { value: 'ROS2', label: 'Navigation Stack' },
-            { value: 'AI/ML', label: 'Vision & Planning' },
-            { value: 'Full-Stack', label: 'Web + Embedded' },
+            { value: 'Robot Arms', label: 'Integration & Programming' },
+            { value: 'PLC / HMI', label: 'Controls & SCADA' },
+            { value: 'AI + Vision', label: 'Inspection & Automation' },
             { value: 'Utah', label: 'Based & Operating' },
           ].map((stat) => (
             <div key={stat.label}>

@@ -5,9 +5,29 @@ const SERVICES = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
       </svg>
     ),
-    title: 'Autonomous Systems',
+    title: 'Robot Arm Workcells',
     description:
-      'End-to-end deployment of autonomous mobile robots (AMRs) with ROS2-based navigation, SLAM mapping, and fleet management for warehouses and manufacturing floors.',
+      'End-to-end design and deployment of robotic arm workcells — pick-and-place, palletizing, machine tending, and assembly. We handle path programming, end-of-arm tooling selection, and safety integration.',
+  },
+  {
+    icon: (
+      <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+      </svg>
+    ),
+    title: 'PLC & Controls',
+    description:
+      'PLC programming, HMI development, and SCADA system design — from standalone machine control to full production line integration. Allen-Bradley, Siemens, and Beckhoff platforms.',
+  },
+  {
+    icon: (
+      <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+      </svg>
+    ),
+    title: 'Benchtop Equipment',
+    description:
+      'Custom semi-automated benchtop fixtures and test stations — designed for your specific process. From concept through mechanical design, wiring, and commissioning at your facility.',
   },
   {
     icon: (
@@ -16,9 +36,9 @@ const SERVICES = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
       </svg>
     ),
-    title: 'AI-Powered Vision',
+    title: 'AI Vision & Inspection',
     description:
-      'Computer vision systems for quality inspection, object detection, and spatial reasoning — using state-of-the-art models deployed on edge hardware for real-time performance.',
+      'Machine vision systems for quality inspection, defect detection, and part verification — powered by deep learning models running on edge hardware for real-time, in-line performance.',
   },
   {
     icon: (
@@ -26,39 +46,19 @@ const SERVICES = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
       </svg>
     ),
-    title: 'Control Software',
+    title: 'Production Software',
     description:
-      'Custom web dashboards, real-time telemetry, and mission planning interfaces — full-stack platforms that give operators complete visibility and control over automated systems.',
+      'Custom dashboards, OEE tracking, and data pipelines from your shop floor to your front office — built in Python with real-time telemetry, alerts, and reporting you actually use.',
   },
   {
     icon: (
       <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
       </svg>
     ),
-    title: 'System Integration',
+    title: 'Autonomous Mobile Robots',
     description:
-      'Bridging the gap between shop-floor hardware and enterprise systems — PLC integration, SCADA connectivity, and seamless data pipelines from sensors to dashboards.',
-  },
-  {
-    icon: (
-      <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-      </svg>
-    ),
-    title: 'Digital Twins',
-    description:
-      'High-fidelity simulation environments mirroring your physical operations — test navigation algorithms, train AI models, and validate deployments before touching real hardware.',
-  },
-  {
-    icon: (
-      <svg className="h-8 w-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" />
-      </svg>
-    ),
-    title: 'Embodied AI',
-    description:
-      'Voice-commanded robotic systems with natural language understanding, LLM-based task planning, and intelligent manipulation — the next generation of human-robot interaction.',
+      'ROS2-based autonomous navigation for material transport — SLAM mapping, fleet management, and web-based mission control for warehouses and manufacturing floors.',
   },
 ];
 
@@ -75,11 +75,11 @@ export default function Services() {
             </span>
           </div>
           <h2 className="text-3xl md:text-4xl font-bold text-navy-100 tracking-tight">
-            From concept to deployment.
+            From floor study to factory floor.
           </h2>
           <p className="mt-4 text-navy-400 leading-relaxed">
-            We handle every layer of the automation stack — mechanical integration, 
-            perception systems, control software, and the infrastructure to manage it all.
+            We design, build, and commission automation systems — from robot arm workcells
+            and PLC-controlled lines to AI-powered inspection stations and custom fixtures.
           </p>
         </div>
 

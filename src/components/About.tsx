@@ -15,21 +15,22 @@ export default function About() {
               Engineering-first.
             </h2>
             <p className="mt-6 text-navy-400 leading-relaxed">
-              Legion Automata is an automation integration company based in Utah. 
-              We specialize in bridging the gap between cutting-edge AI research and 
-              real-world industrial deployment.
+              Legion Automata is a manufacturing automation integrator based in Utah.
+              We design, build, and commission systems that move product — robot arm
+              workcells, PLC-controlled production lines, custom fixtures, and the
+              software that ties it all together.
             </p>
             <p className="mt-4 text-navy-400 leading-relaxed">
-              Founded by Kyle Peterson, we bring deep expertise in robotics software
-              (ROS2, autonomous navigation, computer vision) combined with full-stack 
-              engineering to deliver systems that actually work on the factory floor — 
-              not just in the lab.
+              Founded by Kyle Peterson, we combine hands-on controls engineering
+              (Allen-Bradley, Siemens, Beckhoff) with modern software skills —
+              Python, computer vision, and full-stack dashboards — to deliver
+              automation that's reliable and easy to operate.
             </p>
             <p className="mt-4 text-navy-400 leading-relaxed">
-              We believe the next wave of automation isn't just about hardware — it's 
-              about the intelligence layer. LLM-based task planning, real-time 
-              vision systems, and intuitive operator interfaces are what separate 
-              modern automation from the legacy systems of the past.
+              We believe the best automation is the kind your operators trust.
+              That means clean wiring, clear HMIs, solid documentation, and AI
+              applied only where it genuinely improves throughput or quality —
+              not because it looks good in a pitch deck.
             </p>
           </div>
 
@@ -39,22 +40,22 @@ export default function About() {
               {
                 title: 'Ship Working Systems',
                 description:
-                  'We don\'t deliver slide decks. Every engagement produces deployable software and integrated hardware that runs in your environment.',
+                  'Every project ends with a running system on your floor — wired, programmed, tested, and documented. No prototypes left on a bench.',
               },
               {
-                title: 'Open Standards',
+                title: 'No Vendor Lock-In',
                 description:
-                  'We build on ROS2, open protocols, and documented APIs. You own your system — no vendor lock-in, no black boxes.',
+                  'Open protocols (OPC-UA, MQTT, Modbus), standard PLCs, and documented code. You own the system and can maintain it without us.',
               },
               {
                 title: 'Transparent Process',
                 description:
-                  'Weekly demos, shared Git repos, and real-time dashboards. You see exactly what we\'re building and can steer the direction at any point.',
+                  'Weekly updates, video demos of bench tests, and shared documentation. You know exactly where the project stands at all times.',
               },
               {
                 title: 'Pragmatic AI',
                 description:
-                  'We apply AI where it creates real value — not because it\'s trendy. If a simple sensor solves the problem, we\'ll tell you that too.',
+                  'We add vision or ML when it measurably improves quality or throughput. If a photoelectric sensor solves the problem, we\'ll tell you.',
               },
             ].map((value) => (
               <div key={value.title} className="flex gap-4">
